@@ -14,4 +14,6 @@ document.addEventListener('DOMContentLoaded',function(){
       }
     });
   }
+  // add loaded class for CSS entrance animations
+  document.body.classList.add('is-loaded');
 });

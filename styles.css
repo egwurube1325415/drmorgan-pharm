@@ -82,6 +82,19 @@ input,textarea{padding:10px;border:1px solid #cbd5e1;border-radius:6px}
   .side-menu-btn{display:inline-flex}
 }
 
+/* Mobile drawer (custom) */
+.mobile-drawer{position:fixed;left:0;top:0;bottom:0;width:280px;transform:translateX(-110%);transition:transform .32s cubic-bezier(.2,.9,.2,1);background:linear-gradient(180deg,#ffffff,#f6fbfa);box-shadow:8px 0 30px rgba(16,24,40,0.08);z-index:1060;overflow:auto}
+.mobile-drawer[aria-hidden="true"]{visibility:hidden}
+.mobile-drawer.open{transform:none;visibility:visible}
+.mobile-drawer-inner{padding:18px}
+.mobile-close{background:none;border:0;font-size:22px;line-height:1;position:absolute;right:12px;top:10px}
+.mobile-drawer .side-links{margin-top:36px}
+
+/* ensure the mobile drawer is hidden on large screens */
+@media(min-width:992px){
+  .mobile-drawer{display:none}
+}
+
 @media(min-width:992px){
   .side-menu-btn{display:none}
   .side-item .side-label{display:inline-block}

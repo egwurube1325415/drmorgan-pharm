@@ -48,19 +48,18 @@
       </button>
     </div>
 
-    <!-- Offcanvas side nav for small screens -->
-    <div class="offcanvas offcanvas-start" tabindex="-1" id="sideNav" aria-labelledby="sideNavLabel">
-      <div class="offcanvas-header">
-        <h5 class="offcanvas-title" id="sideNavLabel">Navigation</h5>
-        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-      </div>
-      <div class="offcanvas-body">
-        <ul class="list-unstyled side-links">
-          <li><a class="nav-link" href="#home">Home</a></li>
-          <li><a class="nav-link" href="#about">About</a></li>
-          <li><a class="nav-link" href="#services">Services</a></li>
-          <li><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
+    <!-- Mobile drawer for small screens (custom, avoids Bootstrap offcanvas issues) -->
+    <div id="mobileNav" class="mobile-drawer" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+      <div class="mobile-drawer-inner">
+        <button class="mobile-close" aria-label="Close navigation">×</button>
+        <nav>
+          <ul class="list-unstyled side-links">
+            <li><a class="nav-link" href="#home">Home</a></li>
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#services">Services</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
       </div>
     </div>
 

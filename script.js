@@ -52,4 +52,27 @@ document.addEventListener('DOMContentLoaded',function(){
       }
     });
   });
+
+  // Mobile drawer toggle (custom offcanvas replacement)
+  const mobileNav = document.getElementById('mobileNav');
+  const mobileOpenBtns = document.querySelectorAll('.side-menu-btn');
+  const mobileCloseBtn = mobileNav && mobileNav.querySelector('.mobile-close');
+  function openMobileNav(){
+    if(!mobileNav) return;
+    mobileNav.classList.add('open');
+    mobileNav.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMobileNav(){
+    if(!mobileNav) return;
+    mobileNav.classList.remove('open');
+    mobileNav.setAttribute('aria-hidden','true');
+    document.body.style.overflow = '';
+  }
+  mobileOpenBtns.forEach(b => b.addEventListener('click', openMobileNav));
+  if(mobileCloseBtn) mobileCloseBtn.addEventListener('click', closeMobileNav);
+  // close when link clicked
+  document.querySelectorAll('#mobileNav .nav-link').forEach(l => l.addEventListener('click', closeMobileNav));
+  // close on ESC
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') closeMobileNav(); });
 });

@@ -16,4 +16,29 @@ document.addEventListener('DOMContentLoaded',function(){
   }
   // add loaded class for CSS entrance animations
   document.body.classList.add('is-loaded');
+  // smooth scrolling for in-page links
+  document.querySelectorAll('a[href^="#"]').forEach(function(anchor){
+    anchor.addEventListener('click', function(e){
+      const href = this.getAttribute('href');
+      if(href && href.startsWith('#')){
+        const target = document.querySelector(href);
+        if(target){
+          e.preventDefault();
+          target.scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      }
+    });
+  });
+
+  // close offcanvas after clicking a side link (Bootstrap offcanvas)
+  const sideLinks = document.querySelectorAll('.offcanvas .nav-link');
+  sideLinks.forEach(link => {
+    link.addEventListener('click', function(){
+      const off = document.getElementById('sideNav');
+      if(off){
+        const bsOff = bootstrap.Offcanvas.getInstance(off) || new bootstrap.Offcanvas(off);
+        bsOff.hide();
+      }
+    });
+  });
 });

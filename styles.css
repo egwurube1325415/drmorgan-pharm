@@ -57,3 +57,14 @@ input,textarea{padding:10px;border:1px solid #cbd5e1;border-radius:6px}
   .services-grid{grid-template-columns:1fr}
   .service{padding:14px}
 }
+
+/* Side menu button styling */
+.side-menu-btn{position:fixed;left:14px;top:50%;transform:translateY(-50%) rotate(0deg);z-index:1045;background:linear-gradient(90deg,var(--accent-aqua),var(--accent));border:none;padding:10px 12px;border-radius:10px;color:white}
+.offcanvas{background:linear-gradient(180deg,#ffffff, #f6fafd)}
+.side-links .nav-link{display:block;padding:12px 8px;color:var(--text);text-decoration:none;border-radius:6px}
+.side-links .nav-link:hover{background:rgba(45,212,191,0.06);color:var(--accent)}
+
+@media(min-width: 900px){
+  /* show side button only on smaller screens or keep on large if preferred; keep it always visible */
+  .side-menu-btn{left:22px}
+}

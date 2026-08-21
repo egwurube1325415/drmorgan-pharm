@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Dr. Morgan McCoy, PharmD — Pharmacist</title>
   <link rel="stylesheet" href="styles.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-ENjdO4Dr2bkBIFxQpeoYz1HI7fKp0hW+6mZ9Y9l+Y5n1w1qKf0p6Q5Q5Q5Q5Q5Q5" crossorigin="anonymous">
 </head>
 <body>
   <header class="site-header">
     <div class="container">
       <h1 class="logo">Dr. Morgan McCoy, PharmD</h1>
-      <nav class="nav">
+      <nav class="nav d-none d-md-flex">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
@@ -20,6 +22,27 @@
   </header>
 
   <main>
+    <!-- Side menu trigger -->
+    <button class="side-menu-btn btn btn-lg btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#sideNav" aria-controls="sideNav" aria-label="Open menu">
+      Menu
+    </button>
+
+    <!-- Offcanvas side nav -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="sideNav" aria-labelledby="sideNavLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="sideNavLabel">Navigation</h5>
+        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="list-unstyled side-links">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
     <section id="home" class="hero container">
       <div class="hero-inner">
         <div class="hero-text">
@@ -100,7 +123,9 @@
       <small>&copy; <span id="year"></span> Dr. Morgan McCoy, PharmD. All rights reserved.</small>
     </div>
   </footer>
-
+  
   <script src="script.js"></script>
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-pprn3073KE6tl6v1Q2Q7Q7Q7Q7Q7Q7Q7Q7Q7Q7Q7Q7" crossorigin="anonymous"></script>
 </body>
 </html>

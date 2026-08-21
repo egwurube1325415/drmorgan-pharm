@@ -59,15 +59,22 @@ document.addEventListener('DOMContentLoaded',function(){
   const mobileCloseBtn = mobileNav && mobileNav.querySelector('.mobile-close');
   function openMobileNav(){
     if(!mobileNav) return;
-    mobileNav.classList.add('open');
-    mobileNav.setAttribute('aria-hidden','false');
-    document.body.style.overflow = 'hidden';
+    // make visible then add open class for transition
+    mobileNav.style.display = 'block';
+    // allow a tick for transition
+    requestAnimationFrame(() => {
+      mobileNav.classList.add('open');
+      mobileNav.setAttribute('aria-hidden','false');
+      document.body.style.overflow = 'hidden';
+    });
   }
   function closeMobileNav(){
     if(!mobileNav) return;
     mobileNav.classList.remove('open');
     mobileNav.setAttribute('aria-hidden','true');
     document.body.style.overflow = '';
+    // hide after transition
+    setTimeout(() => { mobileNav.style.display = 'none'; }, 320);
   }
   mobileOpenBtns.forEach(b => b.addEventListener('click', openMobileNav));
   if(mobileCloseBtn) mobileCloseBtn.addEventListener('click', closeMobileNav);

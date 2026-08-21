@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dr. Morgan McCoy, PharmD — Pharmacist</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Dr. Morgan McCoy, PharmD</h1>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h2>Trusted Clinical Pharmacist</h2>
+          <p>Personalized medication management, patient education, and clinical consultations to help you achieve better health outcomes.</p>
+          <a class="btn" href="#contact">Book a Consultation</a>
+        </div>
+        <div class="hero-photo">
+          <picture>
+            <source srcset="assets/morgan.jpeg" type="image/jpeg">
+            <img src="assets/morgan.jpg" alt="Dr. Morgan McCoy" onerror="this.onerror=null;this.src='assets/placeholder-profile.png'" />
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container">
+      <h3>About</h3>
+      <p>Dr. Morgan McCoy, PharmD, is a licensed pharmacist with experience across clinical and community settings. She specializes in medication therapy management, chronic disease support, and patient-focused counseling. Morgan is committed to clear communication, safe medication use, and helping patients reach their health goals through evidence-based care.</p>
+      <ul>
+        <li><strong>Education:</strong> Doctor of Pharmacy (PharmD)</li>
+        <li><strong>Focus Areas:</strong> Medication Therapy Management, Immunizations, Chronic Disease Management, Medication Reconciliation, Telepharmacy</li>
+      </ul>
+    </section>
+
+    <section id="services" class="container">
+      <h3>Services</h3>
+      <div class="services-grid">
+        <div class="service">
+          <h4>Medication Therapy Management (MTM)</h4>
+          <p>Comprehensive medication reviews, personalized plans, and follow-up to optimize therapy and reduce adverse events.</p>
+        </div>
+
+        <div class="service">
+          <h4>Chronic Disease Support</h4>
+          <p>Medication counseling and adherence coaching for conditions like diabetes, hypertension, and asthma.</p>
+        </div>
+
+        <div class="service">
+          <h4>Immunizations & Preventive Care</h4>
+          <p>Flu shots, travel vaccines, and other routine immunizations (where authorized and available).</p>
+        </div>
+
+        <div class="service">
+          <h4>Clinical Consultations</h4>
+          <p>One-on-one clinical reviews for complex regimens, polypharmacy, and transitions of care.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact-section">
+      <h3>Contact</h3>
+      <p>To schedule a consultation or ask a question, please reach out using the form or the contact details below.</p>
+
+      <form id="contactForm" action="mailto:hello@drmorganpharm.com" method="post" enctype="text/plain" class="contact-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button class="btn" type="submit">Send</button>
+      </form>
+
+      <div class="contact-info">
+        <p><strong>Email:</strong> hello@drmorganpharm.com</p>
+        <p><strong>Phone:</strong> (555) 555-0123</p>
+        <p><strong>Location:</strong> Available for virtual consultations and local appointments.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year"></span> Dr. Morgan McCoy, PharmD. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

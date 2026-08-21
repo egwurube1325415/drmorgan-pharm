@@ -68,3 +68,25 @@ input,textarea{padding:10px;border:1px solid #cbd5e1;border-radius:6px}
   /* show side button only on smaller screens or keep on large if preferred; keep it always visible */
   .side-menu-btn{left:22px}
 }
+
+/* Vertical side tab */
+.side-vertical{position:fixed;left:12px;top:50%;transform:translateY(-50%);z-index:1045;display:flex;flex-direction:column;gap:10px;align-items:center}
+.side-item{display:flex;align-items:center;gap:10px;background:transparent;color:var(--text);padding:10px 12px;border-radius:12px;text-decoration:none;border:1px solid transparent}
+.side-item svg{color:var(--accent);transition:transform .28s ease, color .2s}
+.side-item .side-label{display:none;font-weight:600}
+.side-item:focus,.side-item:hover{background:rgba(45,212,191,0.06);transform:translateX(6px);outline:none}
+.side-item:focus svg,.side-item:hover svg{transform:translateY(-3px);color:var(--accent-aqua)}
+
+@media(max-width:991px){
+  .side-vertical{display:none}
+  .side-menu-btn{display:inline-flex}
+}
+
+@media(min-width:992px){
+  .side-menu-btn{display:none}
+  .side-item .side-label{display:inline-block}
+  .side-vertical{left:18px}
+}
+
+/* accessibility */
+.side-item:focus{box-shadow:0 0 0 4px rgba(45,212,191,0.12)}

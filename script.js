@@ -41,4 +41,15 @@ document.addEventListener('DOMContentLoaded',function(){
       }
     });
   });
+
+  // keyboard support: allow side navigation items to be focused and activated with Enter
+  document.querySelectorAll('.side-item').forEach(el => {
+    el.setAttribute('tabindex','0');
+    el.addEventListener('keydown', e => {
+      if(e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+        el.click();
+      }
+    });
+  });
 });

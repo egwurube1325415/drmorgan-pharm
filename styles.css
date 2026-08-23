@@ -61,6 +61,35 @@ input,textarea{padding:10px;border:1px solid #cbd5e1;border-radius:6px}
   .overlay-link{font-size:22px}
 }
 
+/* Large screen: make overlay a left-side panel (about quarter of screen) */
+@media(min-width:992px){
+  /* make overlay a left-side panel that does not cover the whole page */
+  .menu-overlay{align-items:stretch;justify-content:flex-start;left:0;right:auto;top:0;bottom:0;width:28%;background:transparent;}
+  .menu-overlay .menu-inner{max-width:none;width:100%;height:100%;padding:36px 24px;border-radius:0;color:var(--text);background:linear-gradient(180deg,#ffffff,#f6fbfa);box-shadow:8px 0 30px rgba(16,24,40,0.06);}
+  .menu-overlay .menu-close{right:12px;top:12px;color:var(--text);border-color:rgba(16,24,40,0.06)}
+  .menu-overlay .overlay-link{color:var(--text)}
+  /* hide the top hamburger on large screens (side nav provides links) */
+  .hamburger{display:none}
+}
+
+/* page wrapper to shift content when menu is open (desktop) */
+#pageWrapper{transition:margin-left .28s ease}
+body.menu-open #pageWrapper{margin-left:28%}
+}
+
+/* shift main content to the right when the left panel is open on large screens */
+@media(min-width:992px){
+  .menu-open .site-header,
+  .menu-open main,
+  .menu-open .site-footer{
+    margin-left:28%;transition:margin-left .28s ease;
+  }
+}
+
+/* page wrapper to shift content when menu is open (desktop) */
+#pageWrapper{transition:margin-left .28s ease}
+body.menu-open #pageWrapper{margin-left:28%}
+
 /* small accent pulse for calls to action */
 .accent-pulse{position:relative}
 .accent-pulse::after{content:'';position:absolute;left:-6px;right:-6px;top:-6px;bottom:-6px;border-radius:12px;box-shadow:0 0 0 rgba(45,212,191,0.18);animation:pulse 2.6s infinite}

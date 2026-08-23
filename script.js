@@ -95,6 +95,8 @@ document.addEventListener('DOMContentLoaded',function(){
     menuOverlay.setAttribute('aria-hidden','false');
     if(hamburger) hamburger.setAttribute('aria-expanded','true');
     document.body.style.overflow = 'hidden';
+    // add class to shift layout on large screens
+    document.body.classList.add('menu-open');
     // focus first link
     setTimeout(()=>{ if(overlayLinks[0]) overlayLinks[0].focus(); }, 120);
   }
@@ -104,6 +106,8 @@ document.addEventListener('DOMContentLoaded',function(){
     menuOverlay.setAttribute('aria-hidden','true');
     if(hamburger) hamburger.setAttribute('aria-expanded','false');
     document.body.style.overflow = '';
+    // remove layout class
+    document.body.classList.remove('menu-open');
     if(hamburger) hamburger.focus();
   }
   if(hamburger) hamburger.addEventListener('click', openOverlay);

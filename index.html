@@ -11,6 +11,9 @@
 <body>
   <header class="site-header">
     <div class="container">
+      <button id="hamburger" class="hamburger" aria-label="Open navigation" aria-controls="menuOverlay" aria-expanded="false">
+        <span class="hamb-lines" aria-hidden="true"></span>
+      </button>
       <h1 class="logo">Dr. Morgan McCoy, PharmD</h1>
       <!-- top navigation removed: using side navigation only -->
     </div>
@@ -148,6 +151,22 @@
       </div>
     </section>
   </main>
+
+  <!-- Fullscreen menu overlay -->
+  <div id="menuOverlay" class="menu-overlay" aria-hidden="true" role="dialog" aria-label="Main navigation">
+    <div class="menu-inner">
+      <button id="menuClose" class="menu-close" aria-label="Close navigation">×</button>
+      <nav class="overlay-nav" aria-label="Primary">
+        <a class="overlay-link" href="#home">Home</a>
+        <a class="overlay-link" href="#about">About</a>
+        <a class="overlay-link" href="#services">Services</a>
+        <a class="overlay-link" href="#contact">Contact</a>
+      </nav>
+      <div class="overlay-cta">
+        <a class="btn" href="#contact">Book a Consultation</a>
+      </div>
+    </div>
+  </div>
 
   <footer class="site-footer">
     <div class="container">
